@@ -5,7 +5,9 @@
 ## Installation
 
 ### Linux
-`sh
-curl -fsSL https://get.docker.com -o get-docker.sh
-sudo sh ./get-docker.sh --dry-run
-`
+```sh
+$ curl -fsSL https://get.docker.com -o get-docker.sh
+$ sudo sh ./get-docker.sh
+```
+
+## Usage
