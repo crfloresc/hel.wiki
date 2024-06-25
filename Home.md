@@ -2,13 +2,13 @@
 
 - [Docker (version 24.0.7, build afdd53b, or above)](https://docs.docker.com/engine/install/)
 
-## Installation
+# Installation
 
 ### Windows
 
 Follow the instructions on https://docs.docker.com/desktop/install/windows-install/.
 
-### Linux
+## Linux
 
 To install Docker into development environments as non-interactively, run the following:
 
@@ -17,11 +17,11 @@ curl -fsSL https://get.docker.com -o get-docker.sh
 sudo sh ./get-docker.sh
 ```
 
-### Mac
+## Mac
 
 Follow the instructions on https://docs.docker.com/desktop/install/mac-install/.
 
-## Usage
+# Usage
 
 To build the image:
 
